@@ -10,4 +10,4 @@ I build pet projects in public — what I make, how, and what comes out of it.
 
 ---
 
-Привет! Делаю пет-проекты в формате Build in Public. Сейчас — **Айсана** (раньше Decka): бесплатный голосовой помощник без интернета и пульт для ПК из любого Android-телефона. Сайт — [aisana.madiseit.com](https://aisana.madiseit.com), журнал — [madiseit.com](https://madiseit.com/ru).
+Привет! Делаю пет-проекты в формате Build in Public. Сейчас — **Aisana** (раньше Decka): бесплатный голосовой помощник без интернета и пульт для ПК из любого Android-телефона. Сайт — [aisana.madiseit.com](https://aisana.madiseit.com), журнал — [madiseit.com](https://madiseit.com/ru).
